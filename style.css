@@ -1,0 +1,335 @@
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/amiri-arabic-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+600-604, U+606-6FF, U+750-77F, U+890-891, U+8A0, U+8AC, U+8B6-8BD, U+8D1, U+8E4-8FE, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD, U+FE70-FE72, U+FE74, U+FE76-FEFC, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/amiri-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+1E6-1E7, U+237, U+2BC, U+2BE-2BF, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E02-1E03, U+1E0A-1E11, U+1E1E-1E1F, U+1E24-1E25, U+1E28-1E2B, U+1E40-1E41, U+1E56-1E57, U+1E60-1E63, U+1E6A-1E6F, U+1E80-1E85, U+1E92-1E93, U+1E96-1E97, U+1EF2-1EF3, U+2020;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/amiri-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2212, U+2215, U+FEFF;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/amiri-extra-400-normal.woff2) format('woff2');
+  unicode-range: U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A, U+30C, U+312, U+315, U+325-328, U+2000-2001, U+2003-2008, U+200A, U+200F, U+2012, U+2015, U+201B, U+201F, U+2021, U+2024, U+2028-2030, U+2038, U+203E, U+2042, U+2070, U+2074-2079, U+2213, U+221A, U+25CC;
+}
+@font-face {
+  font-family: 'Aref Ruqaa';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/aref-ruqaa-arabic-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+60C, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-66A, U+66E-671, U+674, U+679, U+67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+6A0-6A1, U+6A4, U+6A9, U+6AC, U+6AF, U+6B5, U+6BA-6BB, U+6BD-6BE, U+6C0-6C1, U+6C6, U+6CC, U+6CE-6CF, U+6D2-6D5, U+6E1, U+6F0-6F9, U+762, U+8F1, U+FD3E-FD3F;
+}
+@font-face {
+  font-family: 'Aref Ruqaa';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/aref-ruqaa-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+237, U+300-301, U+303-304, U+308, U+2113;
+}
+@font-face {
+  font-family: 'Aref Ruqaa';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/aref-ruqaa-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Aref Ruqaa';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/aref-ruqaa-extra-400-normal.woff2) format('woff2');
+  unicode-range: U+302, U+30A, U+327, U+2074, U+2118, U+2126, U+2202, U+2206;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/commissioner-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/commissioner-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/commissioner-extra-400-normal.woff2) format('woff2');
+  unicode-range: U+2D8-2D9, U+2DB, U+307, U+30B-30C, U+30F, U+311-312, U+324, U+326, U+328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src:url(fonts/commissioner-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src:url(fonts/commissioner-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src:url(fonts/commissioner-extra-600-normal.woff2) format('woff2');
+  unicode-range: U+2D8-2D9, U+2DB, U+307, U+30B-30C, U+30F, U+311-312, U+324, U+326, U+328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-vietnamese-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1DE-1DF, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+329, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-extra-400-normal.woff2) format('woff2');
+  unicode-range: U+2CD, U+2D8-2D9, U+2DB, U+305, U+307, U+30B-31A, U+31C-320, U+324-326, U+328, U+32A-33F, U+342-36F, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/gentium-book-plus-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/gentium-book-plus-vietnamese-700-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/gentium-book-plus-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1DE-1DF, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+329, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/gentium-book-plus-extra-700-normal.woff2) format('woff2');
+  unicode-range: U+2CD, U+2D8-2D9, U+2DB, U+305, U+307, U+30B-31A, U+31C-320, U+324-326, U+328, U+32A-33F, U+342-36F, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-latin-ext-400-italic.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-vietnamese-400-italic.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-latin-400-italic.woff2) format('woff2');
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1DE-1DF, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+329, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Gentium Book Plus';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/gentium-book-plus-extra-400-italic.woff2) format('woff2');
+  unicode-range: U+2CD, U+2D8-2D9, U+2DB, U+305, U+307, U+30B-31A, U+31C-320, U+324-326, U+328, U+32A-33F, U+342-36F, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E;
+}
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/noto-nastaliq-urdu-arabic-400-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20, U+A0, U+600-604, U+609-615, U+61B-61C, U+61E-65B, U+65D-673, U+679-6A1, U+6A3-6A9, U+6AB-6D5, U+6DD-6DE, U+6E0-6E1, U+6E9, U+6EE-6F9, U+6FF, U+750-77D, U+8A0-8B4, U+8B6-8C7, U+8E3-8FF, U+200C-200E, U+2010-2011, U+FBB2-FBC1, U+FD3E-FD3F, U+FDF2, U+FDF4, U+FDFA-FDFD;
+}
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/noto-nastaliq-urdu-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3;
+}
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/noto-nastaliq-urdu-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/noto-nastaliq-urdu-extra-400-normal.woff2) format('woff2');
+  unicode-range: U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+200F, U+2025, U+25CC;
+}
+
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1433);--ink:light-dark(#111a3a,#eef2ff);--mut:light-dark(#4a5478,#b4bfe6);--cob:light-dark(#1b3a9c,#1b3a9c);--link:light-dark(#1b3a9c,#9db5ff);--tur:light-dark(#c9eef0,#123f58);--red:light-dark(#c4301c,#ff8a75);--line:light-dark(#c5cde8,#33427c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Gentium Book Plus",Georgia,serif;overflow-x:clip}
+section,header,footer,nav{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1240px;margin-inline:auto}
+h1,h2,h3{line-height:1.1;margin:0 0 14px;text-wrap:balance;font-weight:700}h2{font-size:clamp(29px,4vw,42px)}h3{font-size:22px}
+p{margin:0 0 14px;max-width:68ch}section>p{margin-inline:auto}section>p,section>h2{width:100%}section>p{max-width:1240px;padding-right:max(0px,calc(100% - 68ch))}
+a{color:var(--link);text-underline-offset:3px}
+[lang=ota]{font-family:Amiri,"Traditional Arabic",serif;direction:rtl;unicode-bidi:isolate;line-height:1.7}
+i{font-style:italic}small,.ui,button,input,label,th{font-family:Commissioner,system-ui,sans-serif}small{font-size:14px;color:var(--mut)}
+button{font-size:16px;min-height:44px;padding:6px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--cob);color:#fff;border-color:var(--cob)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}::selection{background:var(--red);color:var(--bg)}
+.tur{background:var(--tur)}.row{display:flex;flex-wrap:wrap;gap:8px}.scroll{overflow-x:auto}.scroll a{flex:none}
+table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:14px;font-weight:600;color:var(--mut)}td [lang=ota]{font-size:27px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:36px clamp(28px,5vw,72px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+header{background:var(--cob);color:#fff;padding-block:clamp(28px,4vw,56px)}
+header p{color:#dfe7ff}h1{font-size:clamp(34px,5vw,52px);line-height:1.05}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(28px,5vw,72px);align-items:center}
+#word{font-size:clamp(92px,15vw,190px);line-height:1.55;text-align:center;margin:0;color:#fff}
+#word span{transition:color .2s}#word .on{color:#7fe3e6}
+#cells{display:flex;direction:rtl;justify-content:center;gap:6px}
+#cells button{flex:1 1 0;max-width:92px;padding:4px 2px 8px;background:#15307f;border-color:#5f7bd0;color:#fff;display:grid;justify-items:center}
+#cells button b{font:400 32px/1.5 Amiri,serif}#cells button em{font:400 17px "Gentium Book Plus",serif;direction:ltr}
+#cells button[aria-pressed=true]{background:#c9eef0;color:#111a3a;border-color:#c9eef0}
+#say{direction:ltr;margin:14px auto 0;min-height:84px;max-width:56ch;text-align:center;color:#fff}
+#picks{margin-top:18px}#picks button{background:none;color:#fff;border-color:#8fa5e6;font:400 24px/1.3 Amiri,serif}#picks button[aria-pressed=true]{background:#fff;color:#111a3a}
+header :focus-visible{outline-color:#fff}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+nav{padding-block:0;position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}nav div{display:flex;gap:22px;max-width:1240px;margin:auto}nav a{padding:13px 0;font-size:15px;text-decoration:none;color:var(--ink)}nav a:hover{text-decoration:underline}
+
+
+.time{display:grid;grid-template-columns:8fr 13fr 5fr;gap:4px;margin-top:26px!important}
+.time div{padding:16px 14px;background:var(--tur)}.time div:nth-child(2){background:var(--cob);color:#fff}.time div:nth-child(3){background:var(--red);color:var(--bg)}
+.time b{display:block;font-size:20px;line-height:1.2}.time p{margin:8px 0 0;font-size:16px}
+@media(max-width:760px){.time{grid-template-columns:1fr}}
+
+
+.abc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px;direction:rtl}
+#grid button{padding:4px 2px 8px;display:grid;justify-items:center;background:var(--bg);color:var(--ink)}#grid b{font:400 34px/1.55 Amiri,serif}#grid small{color:inherit;font-size:13px}
+#grid .no b{color:var(--red)}#grid button[aria-pressed=true]{background:var(--cob);color:#fff}#grid button[aria-pressed=true] b{color:#fff}
+#card{position:sticky;top:72px}#card .big{font-size:150px;line-height:1.5;text-align:center;margin:0;max-width:none}
+#forms{display:grid;grid-template-columns:repeat(4,1fr);direction:rtl;text-align:center;border-block:1px solid var(--ink)}#forms div{padding:6px 0 10px}#forms b{display:block;font:400 40px/1.6 Amiri,serif}
+#card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0 0}#card dt{color:var(--mut)}#card dd{margin:0}
+@media(max-width:820px){.abc{grid-template-columns:minmax(0,1fr)}#card{position:static;order:-1;scroll-margin-top:64px}#card .big{display:none}}
+
+
+.root{background:var(--cob);color:#fff}.root p{color:#dfe7ff}.root button{background:none;color:#fff;border-color:#8fa5e6}.root button[aria-pressed=true]{background:#fff;color:#111a3a}
+#roots button{font:400 26px/1.4 Amiri,serif}.root :focus-visible{outline-color:#fff}
+#der{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:24px}
+#der div{border-top:1px solid #8fa5e6;padding:8px 0 18px}#der b{display:block;font:400 46px/1.6 Amiri,serif;direction:rtl;text-align:left}#der mark{background:none;color:#7fe3e6}#der span{display:block}
+.root td,.root th{border-color:#5f7bd0;color:#fff}
+@media(max-width:600px){#der{grid-template-columns:repeat(2,minmax(0,1fr))}#der b{font-size:38px}}
+
+
+.dig{display:flex;justify-content:space-between;gap:4px;margin:20px auto 34px!important;border-block:1px solid var(--ink);padding:8px 0}.dig div{text-align:center;flex:1}.dig b{display:block;font:400 clamp(32px,5vw,54px)/1.4 Amiri,serif}
+input{font-size:22px;min-height:48px;width:9em;max-width:100%;padding:6px 12px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink)}
+#out{font-size:clamp(24px,3.4vw,34px);line-height:1.25;margin:18px 0 6px}
+
+
+#txt{margin-top:26px}#txt section{padding:0;direction:rtl;display:flex;flex-wrap:wrap;gap:14px 24px;margin-bottom:18px}#txt section>div{text-align:center;margin:0}#coz{margin:0;padding-left:20px}#txt b{display:block;font:400 clamp(36px,5vw,50px)/1.65 Amiri,serif}#txt i,#txt span{display:block;direction:ltr;line-height:1.35}#txt span{font-size:15px;color:var(--mut)}
+.h1 i,.h2 span{visibility:hidden}
+#sent{list-style:none;padding:0;margin-block:14px 0}#sent li{border-top:1px solid var(--line);padding:10px 0}#sent [lang=ota]{font-size:32px;display:block;text-align:right}#sent summary{cursor:pointer;color:var(--link);min-height:44px;display:flex;align-items:center}
+
+
+.mis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 18px;margin-top:20px!important}.mis div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));text-align:center;border-top:1px solid #8fa5e6;padding-top:8px}.mis span{font-size:20px;white-space:nowrap}.mis em{font:600 26px/1 Commissioner,sans-serif;color:#7fe3e6}.mis small{grid-column:1/-1;color:#dfe7ff;font-size:15px}
+@media(max-width:900px){.mis{grid-template-columns:repeat(2,minmax(0,1fr))}.mis span{font-size:17px}}
+
+
+.hat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,4vw,56px)}.hat div{border-top:1px solid var(--ink);padding-top:8px}.hat b{display:grid;place-items:center;height:190px;font-weight:400;font-size:clamp(44px,6vw,76px);direction:rtl;line-height:1.6;overflow:hidden}
+@media(max-width:700px){.hat{grid-template-columns:1fr}.hat b{height:150px;font-size:62px}}
+
+
+#quiz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,72px);align-items:center;margin-top:20px}#q{font-size:clamp(80px,13vw,150px);line-height:1.6;text-align:center;margin:0;max-width:none}
+#ans{display:grid;gap:8px}#ans input{width:100%;font-family:"Gentium Book Plus",serif}#ans .row button{min-width:44px;text-align:center;min-height:44px;padding:4px 10px}#ans button{font:400 20px "Gentium Book Plus",serif;text-align:start;min-height:52px}#ans .ok{background:var(--cob);color:#fff}#ans .bad{border:2px solid var(--red);color:var(--red)}#ans button:disabled{cursor:default}#fb{min-height:3.2em;margin:14px 0 8px}
+@media(max-width:700px){#quiz{grid-template-columns:minmax(0,1fr);gap:8px}}
+
+#wk td:first-child{white-space:nowrap;font-weight:700;width:6.5em}
+
+.pay{display:grid;grid-template-columns:20fr 30fr 50fr;gap:4px;margin:20px auto 34px!important}.pay div{background:var(--cob);color:#fff;padding:12px 14px}.pay div:last-child{background:var(--red);color:var(--bg)}.pay b{display:block;font-size:30px;line-height:1.1}
+@media(max-width:600px){.pay{grid-template-columns:1fr}}#olcut ol{padding-left:22px;margin:0}#olcut li{margin-bottom:8px}
+
+footer{background:var(--cob);color:#fff}footer a{color:#fff}footer li{margin-bottom:10px;max-width:72ch}footer ul{padding-left:20px;margin-top:0}footer small{color:#dfe7ff}footer :focus-visible{outline-color:#fff}
+footer li,.root li{margin-bottom:10px}.root a{color:#fff}.root small{color:#dfe7ff}
+.top{background:var(--cob);color:#fff;padding:14px max(5vw,16px)}.top a{color:#fff;font:600 17px Commissioner,sans-serif;text-decoration:none;display:block;max-width:1240px;margin:auto}
+nav a[aria-current]{font-weight:600;box-shadow:inset 0 -3px var(--red)}
+main h1{font-size:clamp(32px,4.4vw,48px);width:100%}
+#konular ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px}#konular li{border-top:1px solid var(--ink);padding:12px 0 18px}#konular a{font-size:21px;font-weight:700}#konular span{display:block}
+.pn{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:24px;border-top:1px solid var(--line)}.pn a{padding:10px 0}

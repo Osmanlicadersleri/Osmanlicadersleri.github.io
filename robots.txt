@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://KULLANICI-ADI.github.io/sitemap.xml
