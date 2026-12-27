@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://KULLANICI-ADI.github.io/sitemap.xml
+Sitemap: https://osmanlicadersleri.github.io/sitemap.xml
